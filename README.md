@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Hajahussain!
+# Hi there 👋, I'm Hajahussain!  [Check out my portfolio!](https://hajahussain.netlify.app/)
 
 🎓 **ECE Final Year Student**  
 💻 Skilled in **Java**, **Python**, **SQL**, **HTML**, **CSS (basic)**  
